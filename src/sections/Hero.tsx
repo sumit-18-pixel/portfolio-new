@@ -8,7 +8,6 @@ import { HireMeWeb } from "@/components/HireMeWeb";
 import { FootballBanner } from "@/components/football/FootballBanner";
 
 import { FloatingMessage } from "@/components/FloatingMessage";
-import FolderComponent from "@/components/FolderComponent";
 
 
 const HEADLINE_TITLES = [
@@ -38,16 +37,6 @@ export function Hero({ onOpenPalette }: { onOpenPalette?: () => void }) {
 
   return (
     <div className="relative ">
-     
-<div className="hidden md:block">
-  <FolderComponent
-data-cursor-label="click to view memories"
-  color="blue"
-  size="sm"
-  className="left-[4%] bottom-[-290%] z-30 rotate-[-4deg]"
-/>
-</div>
-
       <HireMeWeb/>
       <FloatingMessage
   image="/profile.webp"

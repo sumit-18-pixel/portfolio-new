@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { type Project } from "@/config/site";
-import { Globe, ChevronDown, ChevronUp } from "lucide-react";
+import { Globe, Bot } from "lucide-react";
 import { GitHubIcon } from "@/components/icons";
 
 const getProjectGradient = (index: number) => {
@@ -107,10 +107,23 @@ export function ProjectCard({ project: p, index = 0 }: { project: Project; index
               href={p.links.live}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
               aria-label={`${p.title} live site`}
               className="transition-all duration-200 hover:-translate-y-0.5 hover:text-[var(--fg)]"
             >
               <Globe className="size-4" />
+            </a>
+          )}
+          {p.links.bot && (
+            <a
+              href={p.links.bot}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              aria-label={`${p.title} Telegram bot`}
+              className="transition-all duration-200 hover:-translate-y-0.5 hover:text-[var(--fg)]"
+            >
+              <Bot className="size-4" />
             </a>
           )}
           {p.links.source && (
@@ -118,6 +131,7 @@ export function ProjectCard({ project: p, index = 0 }: { project: Project; index
               href={p.links.source}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
               aria-label={`${p.title} repository`}
               className="transition-all duration-200 hover:-translate-y-0.5 hover:text-[var(--fg)]"
             >

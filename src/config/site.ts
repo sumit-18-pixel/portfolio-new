@@ -4,10 +4,11 @@ export type Project = {
   story?: string;
   stack: string[];
   year: string;
-  links: { live?: string; source?: string };
+  links: { live?: string; source?: string; bot?: string };
   featured?: boolean;
   status?: string;
   image?: string;
+  imageFit?: "cover" | "contain";
   categories?: ("Frontend" | "Backend" | "Fullstack")[];
 };
 
@@ -189,10 +190,10 @@ export const site = {
       title: "Gym Management & Automation Bot",
 
       blurb:
-        "A Telegram-based Gym Management & Automation Bot designed to simplify gym operations, member subscriptions, and automated fee reminders.",
+        "A multi-tenant SaaS Telegram automation bot for managing gym members, subscriptions, payments, front-desk QR check-ins, and automated expiry alerts.",
 
       story:
-        "A Telegram-based Gym Management & Automation Bot designed to simplify gym operations and help gym owners efficiently manage their members, subscriptions, and payments.\n\nKey Features:\n• Member registration and profile management.\n• Membership subscription and expiry tracking.\n• Paid and unpaid fee management.\n• Automated expiry notifications and reminders directly via Telegram.\n• Centralized member information management for gym owners to reduce administrative friction.",
+        "A Telegram-based SaaS Gym Management & Automation Bot built to help gym owners run daily operations directly from Telegram with interactive inline dashboards.\n\nKey Features:\n• Member Management — Add, search, and browse all gym members with instant status lookup.\n• Subscriptions & Renewals — Track active memberships, renew plans, and monitor Expiring Soon members.\n• Payments & Analytics — Record fee payments, generate Reports & Stats, and configure gym settings.\n• Front Desk QR Code — Streamlined front-desk QR workflow for quick member interactions.\n• Platform Super Admin Panel — Multi-gym SaaS onboarding to register new gyms and manage all registered gyms from one dashboard.",
 
       stack: [
         "Node.js",
@@ -206,12 +207,16 @@ export const site = {
       year: "2026",
 
       links: {
-        source: "https://github.com/sumit-18-pixel",
+        source: "https://github.com/sumit-18-pixel/Telegram-gym-automation-bot-",
       },
 
       featured: true,
 
-      image: "/project-images/bidding-wars.webp",
+      status: "SaaS Bot",
+
+      image: "/project-images/gym-bot.jpg",
+
+      imageFit: "contain",
 
       categories: [
         "Fullstack",

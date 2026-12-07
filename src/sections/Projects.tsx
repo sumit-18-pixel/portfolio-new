@@ -9,6 +9,7 @@ import {
   X,
   ArrowUpRight,
   ExternalLink,
+  Bot,
 } from "lucide-react";
 import { GitHubIcon } from "@/components/icons";
 import { useNavigate } from "react-router-dom";
@@ -321,7 +322,11 @@ const displayedProjects = useMemo(() => {
                           <img
                             src={activeProject.image}
                             alt={activeProject.title}
-                            className="h-full w-full object-cover"
+                            className={`h-full w-full ${
+                              activeProject.imageFit === "contain"
+                                ? "object-contain py-2"
+                                : "object-cover"
+                            }`}
                           />
 
                           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
@@ -360,6 +365,7 @@ const displayedProjects = useMemo(() => {
                       </p>
 
                       {(activeProject.links.live ||
+                        activeProject.links.bot ||
                         activeProject.links.source) && (
                         <div className="mt-6 flex flex-wrap gap-2">
                           {activeProject.links.live && (
@@ -371,6 +377,20 @@ const displayedProjects = useMemo(() => {
                               className="inline-flex items-center gap-2 rounded-md bg-[var(--fg)] px-4 py-2.5 text-[12px] font-medium text-[var(--bg)] transition-opacity hover:opacity-80"
                             >
                               Live Demo
+                              <ArrowUpRight className="size-3.5" />
+                            </a>
+                          )}
+
+                          {activeProject.links.bot && (
+                            <a
+                              href={activeProject.links.bot}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              onClick={(e) => e.stopPropagation()}
+                              className="inline-flex items-center gap-2 rounded-md bg-[var(--fg)] px-4 py-2.5 text-[12px] font-medium text-[var(--bg)] transition-opacity hover:opacity-80"
+                            >
+                              <Bot className="size-4" />
+                              Try Telegram Bot
                               <ArrowUpRight className="size-3.5" />
                             </a>
                           )}
@@ -410,7 +430,7 @@ const displayedProjects = useMemo(() => {
                                 .map((paragraph, index) => (
                                   <p
                                     key={index}
-                                    className="text-[13.5px] leading-7 text-[var(--muted)] sm:text-[14px]"
+                                    className="whitespace-pre-line text-[13.5px] leading-7 text-[var(--muted)] sm:text-[14px]"
                                   >
                                     {paragraph}
                                   </p>

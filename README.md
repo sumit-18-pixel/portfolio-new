@@ -46,15 +46,16 @@ I'm **Sumit Kohli**, a third-year Computer Science Engineering student passionat
 ## 🚀 Featured Projects
 
 ### 1. Gym Management & Automation Bot
-A Telegram-based automation bot designed to simplify gym operations and help gym owners efficiently manage their members, subscriptions, and payments.
+A multi-tenant SaaS Telegram automation bot designed to simplify gym operations and help gym owners manage members, subscriptions, payments, front-desk QR check-ins, and automated alerts directly from Telegram.
 
+- **Repository:** [sumit-18-pixel/Telegram-gym-automation-bot-](https://github.com/sumit-18-pixel/Telegram-gym-automation-bot-)
 - **Tech Stack:** Node.js, Telegram Bot API, MongoDB, Express.js, REST APIs
 - **Key Features:**
-  - Member registration and profile management
-  - Membership subscription and expiry tracking
-  - Paid and unpaid fee tracking
-  - Automated expiry notifications and reminders directly through Telegram
-  - Centralized dashboard and member information management
+  - Member management (Add, Search, and browse All Members)
+  - Membership renewals and Expiring Soon monitoring with automated alerts
+  - Payment recording, Reports & Stats, and gym settings
+  - Front Desk QR Code workflow
+  - Platform Super Admin panel for SaaS gym registration and onboarding
 
 ### 2. Personal Portfolio Website
 A modern, interactive developer portfolio showcasing technical skills, automation workflows, and cybersecurity learning journey with an interactive UI.

@@ -286,10 +286,11 @@ export const site = {
       year: "2025",
 
       links: {
+        live: "https://sumit-18-pixel.github.io/portfolio/",
         source: "https://github.com/sumit-18-pixel/portfolio",
       },
 
-      status: "v1.0",
+      liveLabel: "Open Portfolio",
 
       featured: false,
 

@@ -264,6 +264,39 @@ export const site = {
         "Fullstack",
       ],
     },
+
+    {
+      title: "My First Portfolio",
+
+      blurb:
+        "My first personal portfolio website built from scratch to practice responsive layouts, clean UI design, and core frontend fundamentals.",
+
+      story:
+        "My first personal portfolio website — the starting point of my web development journey.\n\nKey Highlights:\n• Built from scratch using semantic HTML, CSS, and vanilla JavaScript.\n• Responsive layout across desktop and mobile screens.\n• Showcases early projects, skills, and contact links.",
+
+      stack: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive Design",
+        "Git",
+        "GitHub",
+      ],
+
+      year: "2025",
+
+      links: {
+        source: "https://github.com/sumit-18-pixel",
+      },
+
+      status: "v1.0",
+
+      featured: false,
+
+      categories: [
+        "Frontend",
+      ],
+    },
   ] as Project[],
 
   // =========================================================

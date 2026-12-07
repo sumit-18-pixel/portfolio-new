@@ -70,6 +70,15 @@ A modern, interactive developer portfolio showcasing technical skills, automatio
   - Interactive pixel football minigame ("You vs Sumit")
   - Filterable skill tabs and dynamic responsive layouts
 
+### 3. My First Portfolio
+My first personal portfolio website built from scratch to practice responsive layouts, clean UI design, and core frontend fundamentals.
+
+- **Tech Stack:** HTML, CSS, JavaScript, Responsive Design, Git, GitHub
+- **Key Highlights:**
+  - Built from scratch using semantic HTML, CSS, and vanilla JavaScript
+  - Responsive layout across desktop and mobile screens
+  - Early showcase of projects, skills, and contact links
+
 ---
 
 ## 🎯 Practical Experience

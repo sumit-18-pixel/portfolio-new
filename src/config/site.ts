@@ -162,7 +162,7 @@ export const site = {
       role: "Full Stack & Automation Developer",
       period: "2024 – Present",
       blurb:
-        "Building automated bots, web applications, and backend services. Developed a Telegram-based Gym Management & Automation Bot using Node.js and MongoDB to streamline member subscriptions, payments, and automated alerts.",
+        "Building automated bots, web applications, and backend services. Developed a Telegram Gym Automation Bot using Node.js and MongoDB to streamline member subscriptions, payments, and automated alerts.",
       url: "https://github.com/sumit-18-pixel",
     },
     {
@@ -187,7 +187,7 @@ export const site = {
 
   projects: [
     {
-      title: "Gym Management & Automation Bot",
+      title: "Telegram Gym Automation Bot",
 
       blurb:
         "A multi-tenant SaaS Telegram automation bot for managing gym members, subscriptions, payments, front-desk QR check-ins, and automated expiry alerts.",
@@ -207,6 +207,7 @@ export const site = {
       year: "2026",
 
       links: {
+        bot: "https://web.telegram.org/a/#9186591810",
         source: "https://github.com/sumit-18-pixel/Telegram-gym-automation-bot-",
       },
 

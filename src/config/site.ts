@@ -286,12 +286,14 @@ export const site = {
       year: "2025",
 
       links: {
-        source: "https://github.com/sumit-18-pixel",
+        source: "https://github.com/sumit-18-pixel/portfolio",
       },
 
       status: "v1.0",
 
       featured: false,
+
+      image: "/project-images/first-portfolio.png",
 
       categories: [
         "Frontend",

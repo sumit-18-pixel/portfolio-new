@@ -73,6 +73,7 @@ A modern, interactive developer portfolio showcasing technical skills, automatio
 ### 3. My First Portfolio
 My first personal portfolio website built from scratch to practice responsive layouts, clean UI design, and core frontend fundamentals.
 
+- **Repository:** [sumit-18-pixel/portfolio](https://github.com/sumit-18-pixel/portfolio)
 - **Tech Stack:** HTML, CSS, JavaScript, Responsive Design, Git, GitHub
 - **Key Highlights:**
   - Built from scratch using semantic HTML, CSS, and vanilla JavaScript

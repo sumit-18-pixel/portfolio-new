@@ -208,7 +208,7 @@ export const site = {
       year: "2026",
 
       links: {
-        bot: "https://web.telegram.org/a/#9186591810",
+        bot: "https://t.me/gym_automation_bot",
         source: "https://github.com/sumit-18-pixel/Telegram-gym-automation-bot-",
       },
 

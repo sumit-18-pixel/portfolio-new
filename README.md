@@ -61,6 +61,7 @@ A multi-tenant SaaS Telegram automation bot designed to simplify gym operations 
 ### 2. Personal Portfolio Website
 A modern, interactive developer portfolio showcasing technical skills, automation workflows, and cybersecurity learning journey with an interactive UI.
 
+- **Repository:** [sumit-18-pixel/portfolio-new](https://github.com/sumit-18-pixel/portfolio-new)
 - **Tech Stack:** React, TypeScript, Tailwind CSS, Vite, Framer Motion, GSAP
 - **Key Features:**
   - Modern dark aesthetic with emerald accents

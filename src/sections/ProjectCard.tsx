@@ -109,9 +109,11 @@ export function ProjectCard({ project: p, index = 0 }: { project: Project; index
               rel="noopener noreferrer"
               onClick={(e) => e.stopPropagation()}
               aria-label={`${p.title} live site`}
-              className="transition-all duration-200 hover:-translate-y-0.5 hover:text-[var(--fg)]"
+              className="inline-flex items-center gap-1.5 rounded-md border border-emerald-500/40 bg-emerald-500/15 px-2.5 py-1 font-mono text-[10.5px] font-medium text-emerald-300 transition-all duration-200 hover:-translate-y-0.5 hover:bg-emerald-500/25 hover:text-emerald-200"
             >
-              <Globe className="size-4" />
+              <Globe className="size-3.5" />
+              <span>{p.liveLabel ?? "Live Site"}</span>
+              <ArrowUpRight className="size-3" />
             </a>
           )}
           {p.links.bot && (

@@ -304,8 +304,8 @@ export class FootballGame {
           this.t = 0;
           this.winner = this.score.left > this.score.right ? "left" : "right";
           if (!this.demo) this.emit(this.winner === "left" ? "win" : "lose");
-          const text = this.demo ? (this.winner === "left" ? "RONALDO WINS" : "HARSHIT WINS")
-            : this.winner === "left" ? "YOU WIN!" : "HARSHIT WINS";
+          const text = this.demo ? (this.winner === "left" ? "RONALDO WINS" : "SUMIT WINS")
+            : this.winner === "left" ? "YOU WIN!" : "SUMIT WINS";
           // in the modal the DOM overlay shows the result, so only the banner demo draws it on the canvas
           this.flash = { text, t: this.demo ? 9999 : 0, color: this.winner === "left" ? "#f87171" : "#60a5fa" };
         } else {
@@ -691,7 +691,7 @@ export class FootballGame {
     const big = W >= 320;
     const ds = big ? 2 : 1;
     const leftLabel = this.demo ? "RONALDO" : "YOU";
-    const rightLabel = "HARSHIT";
+    const rightLabel = "SUMIT";
     const digits = `${this.score.left}:${this.score.right}`;
     const lw = textWidth(leftLabel, 1);
     const rw = textWidth(rightLabel, 1);

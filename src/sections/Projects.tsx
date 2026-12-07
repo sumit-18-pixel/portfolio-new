@@ -374,7 +374,7 @@ const displayedProjects = useMemo(() => {
                               onClick={(e) => e.stopPropagation()}
                               className="inline-flex items-center gap-2 rounded-md bg-[var(--fg)] px-4 py-2.5 text-[12px] font-medium text-[var(--bg)] transition-opacity hover:opacity-80"
                             >
-                              Live Demo
+                              {activeProject.liveLabel ?? "Live Demo"}
                               <ArrowUpRight className="size-3.5" />
                             </a>
                           )}

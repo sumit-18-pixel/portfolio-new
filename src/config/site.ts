@@ -5,6 +5,7 @@ export type Project = {
   stack: string[];
   year: string;
   links: { live?: string; source?: string; bot?: string };
+  liveLabel?: string;
   featured?: boolean;
   status?: string;
   image?: string;
@@ -248,13 +249,15 @@ export const site = {
       year: "2026",
 
       links: {
-        live: "http://localhost:3000",
-        source: "https://github.com/sumit-18-pixel",
+        live: "/",
+        source: "https://github.com/sumit-18-pixel/portfolio-new",
       },
+
+      liveLabel: "Open Portfolio",
 
       featured: true,
 
-      image: "/project-images/linkshub.webp",
+      image: "/project-images/portfolio-preview.jpg",
 
       categories: [
         "Frontend",

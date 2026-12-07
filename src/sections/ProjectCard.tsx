@@ -58,18 +58,22 @@ export function ProjectCard({ project: p, index = 0 }: { project: Project; index
             )}
           </div>
 
-          {/* Angled Screenshot Image */}
+          {/* Centered Screenshot Preview */}
           {p.image && !imgError ? (
-            <div className="absolute -right-6 -bottom-3 w-56 h-32 sm:-right-12 sm:-bottom-5 sm:w-72 sm:h-40 rounded-lg border-4 border-[var(--bg)]/40 shadow-xl overflow-hidden group-hover:-right-4 group-hover:-bottom-1 sm:group-hover:-right-9 sm:group-hover:-bottom-2 transition-all duration-300 pointer-events-none">
+            <div className="relative z-10 mt-2.5 flex-1 min-h-0 w-full overflow-hidden rounded-md border border-[var(--line)]/60 bg-black/40 shadow-lg pointer-events-none flex items-center justify-center">
               <img
                 src={p.image}
                 alt={`${p.title} preview`}
-                className="w-full h-full object-cover object-top"
+                className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.03] ${
+                  p.imageFit === "contain"
+                    ? "object-contain p-1"
+                    : "object-cover object-top"
+                }`}
                 onError={() => setImgError(true)}
               />
             </div>
           ) : (
-            <div className="font-serif text-2xl text-[var(--fg)] self-end opacity-90">{p.title}</div>
+            <div className="font-serif text-2xl text-[var(--fg)] self-center opacity-90">{p.title}</div>
           )}
         </div>
 

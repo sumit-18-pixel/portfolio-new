@@ -4,7 +4,6 @@ import { Shell } from "@/components/Layout";
 import { site } from "@/config/site";
 import { MapPin, Search, RotateCw, Eye } from "lucide-react";
 import { useVisitor } from "@/context/VisitorContext";
-import { HireMeWeb } from "@/components/HireMeWeb";
 import { FootballBanner } from "@/components/football/FootballBanner";
 
 import { FloatingMessage } from "@/components/FloatingMessage";
@@ -37,7 +36,6 @@ export function Hero({ onOpenPalette }: { onOpenPalette?: () => void }) {
 
   return (
     <div className="relative ">
-      <HireMeWeb/>
       <FloatingMessage
   image="/profile.webp"
   message="Have A Good Day!"

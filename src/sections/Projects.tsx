@@ -9,6 +9,7 @@ import {
   X,
   ArrowUpRight,
   ExternalLink,
+  Bot,
 } from "lucide-react";
 import { GitHubIcon } from "@/components/icons";
 import { useNavigate } from "react-router-dom";
@@ -364,6 +365,7 @@ const displayedProjects = useMemo(() => {
                       </p>
 
                       {(activeProject.links.live ||
+                        activeProject.links.bot ||
                         activeProject.links.source) && (
                         <div className="mt-6 flex flex-wrap gap-2">
                           {activeProject.links.live && (
@@ -375,6 +377,20 @@ const displayedProjects = useMemo(() => {
                               className="inline-flex items-center gap-2 rounded-md bg-[var(--fg)] px-4 py-2.5 text-[12px] font-medium text-[var(--bg)] transition-opacity hover:opacity-80"
                             >
                               {activeProject.liveLabel ?? "Live Demo"}
+                              <ArrowUpRight className="size-3.5" />
+                            </a>
+                          )}
+
+                          {activeProject.links.bot && (
+                            <a
+                              href={activeProject.links.bot}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              onClick={(e) => e.stopPropagation()}
+                              className="inline-flex items-center gap-2 rounded-md bg-[var(--fg)] px-4 py-2.5 text-[12px] font-medium text-[var(--bg)] transition-opacity hover:opacity-80"
+                            >
+                              <Bot className="size-4" />
+                              Open Bot
                               <ArrowUpRight className="size-3.5" />
                             </a>
                           )}

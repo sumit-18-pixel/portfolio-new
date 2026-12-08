@@ -3,6 +3,7 @@ import { Shell, GapBand, SectionHeader } from "@/components/Layout";
 import { site } from "@/config/site";
 import { ArrowRight, Fingerprint } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { ThumbprintModal } from "./ThumbprintModal";
 
 const QUOTES = [
   {
@@ -34,11 +35,10 @@ type Thumbprint = {
   rotation: number;
 };
 
-const THUMBPRINT_URL = "https://leave-your-thumbprint.vercel.app/";
-
 export function Footer() {
   const [localTime, setLocalTime] = useState<string>("");
   const [quoteIndex, setQuoteIndex] = useState(0);
+  const [thumbprintOpen, setThumbprintOpen] = useState(false);
   const [thumbprints, setThumbprints] = useState<Thumbprint[]>([]);
   const thumbprintArea = useRef<HTMLDivElement>(null);
   const lastThumbprint = useRef<{ x: number; y: number } | null>(null);
@@ -144,20 +144,24 @@ export function Footer() {
             </div>
 
             <div className="mt-4 flex justify-center">
-              <a
-                href={THUMBPRINT_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="group inline-flex items-center gap-2 rounded-lg border border-[var(--line)] bg-[var(--bg)] px-4 py-2 text-[13px] font-semibold text-[var(--fg)] transition-colors duration-200 hover:border-sky-400/60 hover:text-sky-300"
+              <button
+                type="button"
+                onClick={() => setThumbprintOpen(true)}
+                className="group inline-flex cursor-pointer items-center gap-2 rounded-lg border border-[var(--line)] bg-[var(--bg)] px-4 py-2 text-[13px] font-semibold text-[var(--fg)] transition-colors duration-200 hover:border-sky-400/60 hover:text-sky-300"
               >
                 <Fingerprint className="size-3.5" />
                 Leave your thumbprint
                 <ArrowRight className="size-3.5 transition-transform duration-200 group-hover:translate-x-1" />
-              </a>
+              </button>
             </div>
           </div>
         </Shell>
       </div>
+
+      <ThumbprintModal
+        open={thumbprintOpen}
+        onClose={() => setThumbprintOpen(false)}
+      />
 
       {/* Quote Band */}
       <GapBand className="border-t border-[var(--line)]" />
